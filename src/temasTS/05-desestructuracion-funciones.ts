@@ -1,4 +1,5 @@
-interface Producto{
+
+export interface Producto{   //exportación no.1
     nombre:string;
     precio:number;
 
@@ -24,7 +25,7 @@ const iva=calcularIVA(articulos);
 console.log(`El IVA es: ${iva}`);
 
 //Desestructuracion en funcions
-function calcularIVADos(productos:Producto[]):[number, number]{
+export function calcularIVADos(productos:Producto[]):[number, number]{ //Exportación no.2
     let total=0;
     for(let producto of productos){
         total+=producto.precio;
